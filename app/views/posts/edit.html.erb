@@ -1,0 +1,10 @@
+<% content_for :title, "Editing post" %>
+
+<h1>Editing post</h1>
+
+<%= render "form", post: @post %>
+
+<div class="actions">
+  <%= link_to "Show this post", @post, class: "btn secondary" %>
+  <%= link_to "Back to posts", posts_path, class: "btn secondary" %>
+</div>

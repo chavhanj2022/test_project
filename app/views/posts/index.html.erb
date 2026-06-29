@@ -1,0 +1,22 @@
+<% if notice.present? %>
+  <p class="flash"><%= notice %></p>
+<% end %>
+
+<% content_for :title, "Posts" %>
+
+<h1>Posts</h1>
+
+<div id="posts">
+  <% if @posts.any? %>
+    <% @posts.each do |post| %>
+      <%= render post %>
+      <p>
+        <%= link_to "Show this post", post, class: "btn secondary" %>
+      </p>
+    <% end %>
+  <% else %>
+    <div class="empty-state">
+      No posts yet. <%= link_to "Create the first one", new_post_path %>.
+    </div>
+  <% end %>
+</div>

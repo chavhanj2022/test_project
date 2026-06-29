@@ -1,0 +1,20 @@
+<div id="<%= dom_id post %>" class="card">
+  <p class="field-value">
+    <span class="field-label">Title</span>
+    <strong><%= post.title %></strong>
+  </p>
+
+  <p class="field-value">
+    <span class="field-label">Body</span>
+    <%= post.body.presence || "—" %>
+  </p>
+
+  <p class="field-value">
+    <span class="field-label">Published</span>
+    <% if post.published %>
+      <span class="badge published">Published</span>
+    <% else %>
+      <span class="badge draft">Draft</span>
+    <% end %>
+  </p>
+</div>
